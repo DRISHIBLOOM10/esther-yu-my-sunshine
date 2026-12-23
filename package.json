@@ -5,7 +5,15 @@
   "author": "Alan Marcelo",
   "icon": "icon.jpg",
   "description": "Coding is never lonely when Esther Yu is with you.",
-  "version": "0.0.2",
+ "version": "0.0.3",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DRISHIBLOOM10/esther-yu-my-sunshine"
+  },
+  "bugs": {
+    "url": "https://github.com/DRISHIBLOOM10/esther-yu-my-sunshine/issues"
+  },
+  "homepage": "https://github.com/DRISHIBLOOM10",
   "engines": {
     "vscode": "^1.150.0"
   },
